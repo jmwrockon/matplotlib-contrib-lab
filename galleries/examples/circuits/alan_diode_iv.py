@@ -39,6 +39,18 @@ if __name__ == '__main__':
 
 # %%
 #
+# .. admonition:: References
+#
+#    The use of the following functions, methods, classes and modules
+#    is shown in this example:
+#
+#    - `matplotlib.pyplot.subplots`
+#    - `matplotlib.axes.Axes.plot`
+#    - `matplotlib.axes.Axes.set_yscale`
+#    - `matplotlib.axes.Axes.set_xlabel`, `matplotlib.axes.Axes.set_ylabel`, `matplotlib.axes.Axes.set_title`
+#    - `matplotlib.axes.Axes.grid`
+#    - `matplotlib.pyplot.show`
+#
 # .. tags::
 #
 #    plot-type: line
