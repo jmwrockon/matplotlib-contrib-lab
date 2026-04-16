@@ -37,4 +37,11 @@ ax.grid(True)
 if __name__ == '__main__':
     plt.show()
 
+# %%
+#
+# .. tags::
+#
+#    plot-type: line
+#    level: beginner
+
 
