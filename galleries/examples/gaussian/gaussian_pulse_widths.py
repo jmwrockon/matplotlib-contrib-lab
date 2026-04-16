@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 t = np.linspace(-5, 5, 500)
-sigmas = [0.5, 1.0, 2.0]
+sigmas = [0.5,1.0,2.0]
 
 fig, ax = plt.subplots(figsize=(8, 4))
 
