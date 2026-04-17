@@ -1,0 +1,40 @@
+"""
+Moving Average Filter
+
+This is an example showing a simple moving average filter. It turns a noisy signal into a smoother one by average every point with the ones near it.
+"""
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+
+# --- Your plotting code here (15-30 lines) ---
+# Use plt.subplots(), ax.plot(), ax.set(), etc.
+# Generate data with numpy (linspace, random, exp, sin, etc.)
+
+rng = np.random.default_rng(7561)
+t = np.linspace(0, 2, 400)
+y = np.sin(2 * np.pi * t) + rng.normal(0, 0.3, t.size)
+smooth = np.convolve(y, np.ones(20) / 20, "same")
+
+plt.plot(t, y, color="0.6", linewidth=1.0, label="Noisy signal")
+plt.plot(t, smooth, color="tab:blue", linewidth=2.0, label="Moving average (window=20)")
+plt.legend(loc="upper right")
+plt.show()
+
+ # %%
+ #
+ # .. admonition:: References
+ #
+ #    The use of the following functions, methods, classes and modules
+ #    is shown in this example:
+ #
+ #    - `matplotlib.axes.Axes.plot` / `matplotlib.pyplot.plot`
+ #    - `matplotlib.axes.Axes.legend` / `matplotlib.pyplot.legend`
+ #
+ # .. tags::
+ #
+ #    plot-type: line
+ #    level: beginner
+
+plt.show()
