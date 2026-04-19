@@ -1,4 +1,6 @@
-"""Sensor Calibration Comparison.
+"""
+Sensor Calibration
+==================
 
 This example demonstrates how to generate synthetic temperature sensor data
 and compare calibration characteristics between two sensors. Useful for
