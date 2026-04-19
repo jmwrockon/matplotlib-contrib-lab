@@ -8,6 +8,10 @@ import pytest
 
 matplotlib.use("Agg")
 
+pytestmark = pytest.mark.filterwarnings(
+    "ignore:FigureCanvasAgg is non-interactive, and thus cannot be shown:UserWarning"
+)
+
 GALLERY_ROOT = pathlib.Path(__file__).resolve().parent.parent / "galleries" / "examples"
 
 
