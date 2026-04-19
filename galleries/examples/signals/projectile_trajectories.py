@@ -49,9 +49,14 @@ plt.show()
 #    is shown in this example:
 #
 #    - `matplotlib.axes.Axes.plot` / `matplotlib.pyplot.plot`
+#    - `matplotlib.axes.Axes.set_xlabel` / `matplotlib.pyplot.xlabel`
+#    - `matplotlib.axes.Axes.set_ylabel` / `matplotlib.pyplot.ylabel`
+#    - `matplotlib.axes.Axes.set_title` / `matplotlib.pyplot.title`
 #    - `matplotlib.axes.Axes.set_aspect` / `matplotlib.pyplot.axis`
 #    - `matplotlib.axes.Axes.legend` / `matplotlib.pyplot.legend`
+#    - `matplotlib.axes.Axes.grid` / `matplotlib.pyplot.grid`
 #    - `matplotlib.pyplot.subplots`
+#    - `matplotlib.pyplot.show`
 #
 # .. tags::
 #
