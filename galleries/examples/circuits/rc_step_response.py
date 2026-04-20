@@ -9,6 +9,7 @@ the charging curve for several time-constant values, illustrating how
 component values affect the transient response.
 """
 
+import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -41,7 +42,10 @@ ax.set_ylim(0, v_in * 1.1)
 ax.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.show()
+if mpl.get_backend().lower() == "agg":
+    plt.close(fig)
+else:
+    plt.show()
 
 # %%
 #
