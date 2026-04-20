@@ -1,6 +1,6 @@
 """
 ==================================
-Central Limit Theorem from Uniform
+Central Limit Theorem Example from Uniform
 ==================================
 
 The central limit theorem states that sums of independent random variables
@@ -10,10 +10,6 @@ uniform samples and shows how the histogram becomes bell-shaped as N grows.
 
 import matplotlib.pyplot as plt
 import numpy as np
-
-# --- Your plotting code here (15-30 lines) ---
-# Use plt.subplots(), ax.plot(), ax.set(), etc.
-# Generate data with numpy (linspace, random, exp, sin, etc.)
 
 rng = np.random.default_rng(105)
 n_trials = 4000
@@ -39,3 +35,18 @@ fig.suptitle("CLT: Sums of Uniform(0,1) Samples")
 fig.tight_layout()
 
 plt.show()
+
+# %%
+#
+# .. admonition:: References
+#
+#    The use of the following functions, methods, classes and modules
+#    is shown in this example:
+#
+#    - `matplotlib.axes.Axes.hist` / `matplotlib.pyplot.hist`
+#    - `matplotlib.pyplot.subplots`
+#
+# .. tags::
+#
+#    plot-type: histogram
+#    level: beginner
