@@ -1,8 +1,20 @@
+
 """
 Gaussian pulse widths.
 
-This example shows how Gaussian pulses change shape as the width (sigma) varies.
+This example shows how Gaussian pulses change shape as sigma varies.
+
+References
+----------
+matplotlib.pyplot.plot
+matplotlib.pyplot.legend
+
+Tags
+----
+plot-type: line
+level: beginner
 """
+
 
 import numpy as np
 import matplotlib.pyplot as plt
