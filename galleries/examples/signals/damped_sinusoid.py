@@ -8,6 +8,7 @@ RLC circuits, mechanical oscillators, and acoustic resonators. This
 example plots the oscillation alongside its exponential decay envelope.
 """
 
+import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -35,7 +36,10 @@ ax.set_xlim(0, 2)
 ax.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.show()
+if mpl.get_backend().lower() == "agg":
+    plt.close(fig)
+else:
+    plt.show()
 
 # %%
 #
