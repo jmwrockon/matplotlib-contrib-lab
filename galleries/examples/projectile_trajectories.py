@@ -1,6 +1,6 @@
 """Projectile Trajectory with no air drag
 
-This code simulates the trajectory of a projectile launched at an angle with an initial velocity, 
+This code simulates the trajectory of a projectile launched at an angle with an initial velocity 
 ignoring air resistance. The projectile's position is calculated using the equations of motion under
 constant acceleration due to gravity. This helps engineers establish a baseline for designing projectiles and testing for future refrences.
 """
